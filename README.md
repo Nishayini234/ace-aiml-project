@@ -103,7 +103,7 @@ The project uses `StandardScaler` for feature standardization in the Linear Regr
 
 Watch the project explanation video here:
 
-[Click here to watch the video](https://drive.google.com/file/d/1zFIeSeGkgsocxRhyy_wI7SSxDyoBHySP/view?usp=drive_link)
+[Click here to watch the video](https://drive.google.com/file/d/1zFIeSeGkgsocxRhyy_wI7SSxDyoBHySP/view?usp=sharing)
 
 ## Expected Outcome
 
